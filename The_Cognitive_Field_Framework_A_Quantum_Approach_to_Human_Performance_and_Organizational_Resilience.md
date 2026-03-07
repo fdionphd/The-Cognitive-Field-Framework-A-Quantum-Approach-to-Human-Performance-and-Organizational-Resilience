@@ -2,7 +2,7 @@
 **Date:** October 2023  
 **Distribution:** Executive Leadership, HR Strategy, Organizational Development  
 **Subject:** Applied Cognitive Architecture for High-Performance Environments
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 
 ---
 ## Executive Summary
@@ -206,12 +206,12 @@ To begin integrating the Cognitive Field Framework into your organization:
 **References**
 * Atmanspacher, H., & Filk, T. (2010). *A quantum-like model of consciousness.* Mind and Matter.
 * Csikszentmihalyi, M. (1990). *Flow: The psychology of optimal experience.* Harper & Row.
-* F. Dion, Ph.D. (2023). [The Quantum Architecture of Mind: A Cognitive Field Framework for Wave Function Collapse and Experiential Actualization](https://doi.org/10.5281/zenodo.18398406).
+* Dion Fryson, Ph.D. (2023). [The Quantum Architecture of Mind: A Cognitive Field Framework for Wave Function Collapse and Experiential Actualization](https://doi.org/10.5281/zenodo.18398406).
 * Hameroff, S., & Penrose, R. (2014). *Consciousness in the universe.* Physics of Life Reviews.
 * Schwartz, J. M., et al. (2005). *Quantum physics in neuroscience and psychology.* Philosophical Transactions of the Royal Society B.
 * Wilber, K. (2000). *Integral psychology.* Shambhala.
 
 ---
-**ORCID Verification:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**ORCID Verification:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
 
-**Formal Citation:** F. Dion, Ph.D. (2023). *The Cognitive Field Framework: A Quantum Approach to Human Performance and Organizational Resilience*. TUOS Press. DOI: [10.5281/zenodo.18398414](https://doi.org/10.5281/zenodo.18398414).
+**Formal Citation:** Dion Fryson, Ph.D. (2023). *The Cognitive Field Framework: A Quantum Approach to Human Performance and Organizational Resilience*. TUOS Press. DOI: [10.5281/zenodo.18398414](https://doi.org/10.5281/zenodo.18398414).
